@@ -114,4 +114,5 @@ Login页面
 
 主页 嵌入了trip页面
 
+![image](https://github.com/wlongdu/nginx-demo/blob/master/login.png?raw=true)
 
