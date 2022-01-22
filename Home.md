@@ -116,9 +116,13 @@ app.use((req, res, next) => {
 
 Login页面
 
+http://www.airchinacc.com/login
+
 ![image](https://github.com/wlongdu/nginx-demo/blob/master/home.png?raw=true)
 
 主页 嵌入了trip页面
+
+http://www.airchinacc.com/
 
 ![image](https://github.com/wlongdu/nginx-demo/blob/master/login.png?raw=true)
 
