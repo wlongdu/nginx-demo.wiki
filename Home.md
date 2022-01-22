@@ -108,7 +108,10 @@ app.use((req, res, next) => {
 
 # 效果展示
 
-主页 嵌入了trip页面
+Login页面
+
 ![image](https://github.com/wlongdu/nginx-demo/blob/master/home.png?raw=true)
+
+主页 嵌入了trip页面
 
 
